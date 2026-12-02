@@ -1,5 +1,17 @@
 # Open in WhatsApp
 
+> [!WARNING]
+> **This repository is deprecated and archived. It is no longer maintained.**
+>
+> The bot has been rewritten in Rust. Use
+> **[amr3k/OiWA-rs](https://github.com/amr3k/OiWA-rs)** instead — that is the
+> maintained implementation, and it publishes multi-arch container images at
+> `ghcr.io/amr3k/oiwa-rs` for both `linux/amd64` and `linux/arm64`.
+>
+> This Python code stays online for reference only. Its dependencies are frozen
+> and no bug fixes, dependency updates or security patches will be applied. Open
+> issues and pull requests here will not be triaged.
+
 ![LICENSE](https://img.shields.io/github/license/amr3k/oiwa?style=flat&color=ff0000)
 ![GitHub issues](https://img.shields.io/github/issues/amr3k/oiwa?color=fdf629)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/amr3k/oiwa?color=c4fff9&label=Repo%20size)
@@ -15,8 +27,16 @@
 
 ## [See it in action](https://t.me/OiWA_bot)
 
+The bot itself is still up, but it now runs the Rust port rather than the code
+in this repository.
 
 # Deploy
+
+> The deployment instructions below are historical. They describe how this
+> Python implementation was run; use the
+> [Rust port's README](https://github.com/amr3k/OiWA-rs#docker) for a
+> supported setup.
+
 > If you want to deploy to vercel, you'll find the relevant code in `vercel` branch, just select it from top left branches menu, or locally by running `git checkout vercel`.
 ## Using docker
 
